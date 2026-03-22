@@ -7,7 +7,7 @@ import StudySuggestion from './StudySuggestion';
 import MusicPlayer from './MusicPlayer';
 import { FiBookOpen } from 'react-icons/fi';
 
-const API_BASE = 'http://127.0.0.1:5000';
+const API_BASE = 'https://study-planner-e1sg.vercel.app';
 
 function Dashboard() {
   const [mood, setMood] = useState('focused');
