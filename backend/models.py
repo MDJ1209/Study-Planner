@@ -1,7 +1,10 @@
 import sqlite3
 import os
 
-DATABASE = os.path.join(os.path.dirname(__file__), 'planner.db')
+if os.environ.get('VERCEL') == '1':
+    DATABASE = os.path.join('/tmp', 'planner.db')
+else:
+    DATABASE = os.path.join(os.path.dirname(__file__), 'planner.db')
 
 def get_db_connection():
     conn = sqlite3.connect(DATABASE)
