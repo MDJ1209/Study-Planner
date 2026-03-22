@@ -1,0 +1,20 @@
+# Frontend ignores
+frontend/node_modules/
+frontend/dist/
+frontend/.env
+frontend/.env.local
+frontend/.vite/
+
+# Backend ignores
+backend/venv/
+backend/__pycache__/
+backend/*.pyc
+backend/.env
+backend/py_err.log
+
+# Database Support (Ignore SQLite db)
+backend/planner.db
+
+# OS generated files
+.DS_Store
+Thumbs.db
